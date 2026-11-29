@@ -1,0 +1,241 @@
+[
+ {
+  "crop": "Rice",
+  "keywords": [
+   "bacterial"
+  ],
+  "problem": "Bacterial Leaf Blight",
+  "scientific_name": "Xanthomonas oryzae pv. oryzae",
+  "severity": "high",
+  "causes": [
+   "Bacteria that enter through leaf tips, wounds and water pores.",
+   "Spreads through rain splash, flowing irrigation water and infected seed.",
+   "Gets worse with too much nitrogen fertiliser and long wet, windy weather."
+  ],
+  "symptoms": [
+   "Yellow, water-soaked stripes start at leaf tips and edges.",
+   "Stripes turn white or grey and the leaf dries.",
+   "Young seedlings can wilt completely."
+  ],
+  "water": "Do not let water stand deep or flow from an infected field to a clean one. Drain the field for a few days if possible, then give normal irrigation. Do not top-dress nitrogen until the disease slows.",
+  "chemical": [
+   {
+    "name": "Streptocycline + Copper oxychloride 50% WP",
+    "dose": "0.15 g Streptocycline + 2.5 g Copper oxychloride per litre of water",
+    "spray_volume": "about 200 litres of spray water per acre",
+    "interval": "repeat after 10 to 12 days, at most 2 to 3 sprays",
+    "caution": "Typical label dose. Always read the product label and wear gloves and a mask."
+   }
+  ],
+  "natural": [
+   "Fresh cow dung extract: stir 2 kg fresh cow dung in 10 litres water, let it settle, filter, and spray the clear liquid.",
+   "Neem seed kernel extract: 50 g per litre of water."
+  ],
+  "prevention": [
+   "Use resistant varieties and clean seed.",
+   "Split nitrogen into small doses.",
+   "Keep bunds and channels free of weeds.",
+   "Do not move water or tools from infected fields."
+  ]
+ },
+ {
+  "crop": "Rice",
+  "keywords": [
+   "blast"
+  ],
+  "problem": "Rice Blast",
+  "scientific_name": "Magnaporthe oryzae",
+  "severity": "high",
+  "causes": [
+   "A fungus whose spores travel by wind.",
+   "Favoured by cloudy, humid weather and cool nights.",
+   "Too much nitrogen and very dense planting make it worse."
+  ],
+  "symptoms": [
+   "Diamond or eye shaped spots with a grey centre and brown edge.",
+   "Spots join and whole leaves dry.",
+   "Neck of the panicle can turn black and break."
+  ],
+  "water": "Avoid water stress: keep about 2 to 5 cm of water in the field and do not let the soil dry and crack. Avoid heavy extra nitrogen.",
+  "chemical": [
+   {
+    "name": "Tricyclazole 75% WP",
+    "dose": "0.6 g per litre of water",
+    "spray_volume": "about 200 litres of spray water per acre",
+    "interval": "second spray after 10 to 15 days; spray at tillering and at panicle emergence",
+    "caution": "Typical label dose. Always read the product label and wear gloves and a mask."
+   }
+  ],
+  "natural": [
+   "Neem oil: 5 ml per litre of water with a few drops of soap.",
+   "Pseudomonas fluorescens: 10 g per litre of water as a foliar spray."
+  ],
+  "prevention": [
+   "Grow resistant varieties.",
+   "Treat seed before sowing.",
+   "Avoid late and very dense planting.",
+   "Burn or bury infected straw after harvest."
+  ]
+ },
+ {
+  "crop": "Rice",
+  "keywords": [
+   "tungro"
+  ],
+  "problem": "Rice Tungro",
+  "scientific_name": "Rice tungro viruses (spread by green leafhopper)",
+  "severity": "high",
+  "causes": [
+   "A virus carried from plant to plant by the green leafhopper insect.",
+   "Infected plants and weeds near the field keep the virus alive.",
+   "Staggered planting gives the insect green plants all season."
+  ],
+  "symptoms": [
+   "Leaves turn yellow to orange, starting at the tip.",
+   "Plants stay short with fewer tillers.",
+   "Panicles are small with empty grains."
+  ],
+  "water": "There is no cure for infected plants. Give normal irrigation and avoid water stress so healthy plants stay strong. Draining the field for a few days can reduce leafhopper numbers.",
+  "chemical": [
+   {
+    "name": "Imidacloprid 17.8% SL (kills the leafhopper, not the virus)",
+    "dose": "0.2 ml per litre of water (about 40 ml per acre)",
+    "spray_volume": "about 200 litres of spray water per acre",
+    "interval": "one spray; repeat only if insects return after 10 to 15 days",
+    "caution": "Typical label dose. Always read the product label and wear gloves and a mask."
+   }
+  ],
+  "natural": [
+   "Neem oil: 5 ml per litre of water against leafhoppers.",
+   "Pull out and bury badly infected plants early.",
+   "Use light traps at night to catch leafhoppers."
+  ],
+  "prevention": [
+   "Grow resistant varieties.",
+   "Plant all fields in the area at about the same time.",
+   "Remove weeds and old rice stubble.",
+   "Do not grow rice next to a field with tungro."
+  ]
+ },
+ {
+  "crop": "Wheat",
+  "keywords": [
+   "yellow",
+   "stripe"
+  ],
+  "problem": "Yellow (Stripe) Rust",
+  "scientific_name": "Puccinia striiformis",
+  "severity": "high",
+  "causes": [
+   "A fungus whose spores travel by wind.",
+   "Favoured by cool weather (10 to 15 C), fog, dew and humid mornings.",
+   "Can spread across a whole field within days."
+  ],
+  "symptoms": [
+   "Yellow to orange powdery stripes along the leaf veins.",
+   "Powder rubs off on fingers.",
+   "Leaves dry up early."
+  ],
+  "water": "Irrigate in the morning, not in the evening, and do not over-irrigate. Avoid keeping the crop wet in foggy weather.",
+  "chemical": [
+   {
+    "name": "Propiconazole 25% EC",
+    "dose": "1 ml per litre of water",
+    "spray_volume": "about 200 litres of spray water per acre",
+    "interval": "repeat once after 15 days if the disease continues",
+    "caution": "Typical label dose. Always read the product label and wear gloves and a mask."
+   }
+  ],
+  "natural": [
+   "There are few reliable natural options once rust has started.",
+   "Neem oil 5 ml per litre only slows early spread.",
+   "Remove self-grown wheat and weeds near the field."
+  ],
+  "prevention": [
+   "Grow rust-resistant varieties.",
+   "Sow on time and avoid late sowing.",
+   "Do not grow one variety over a very large area.",
+   "Check leaves weekly in January and February."
+  ]
+ },
+ {
+  "crop": "Wheat",
+  "keywords": [
+   "brown",
+   "leaf rust"
+  ],
+  "problem": "Brown (Leaf) Rust",
+  "scientific_name": "Puccinia triticina",
+  "severity": "medium",
+  "causes": [
+   "A fungus spread by wind-blown spores.",
+   "Favoured by warm, humid weather (15 to 25 C) and leaf wetness.",
+   "Dense, heavily fertilised crops get more disease."
+  ],
+  "symptoms": [
+   "Small round orange-brown pustules scattered on leaves.",
+   "Pustules break open and release brown powder.",
+   "Leaves yellow and dry in bad attacks."
+  ],
+  "water": "Irrigate in the morning and avoid water standing on leaves overnight. Do not over-irrigate or apply extra nitrogen.",
+  "chemical": [
+   {
+    "name": "Propiconazole 25% EC",
+    "dose": "1 ml per litre of water",
+    "spray_volume": "about 200 litres of spray water per acre",
+    "interval": "repeat once after 15 days if needed",
+    "caution": "Typical label dose. Always read the product label and wear gloves and a mask."
+   }
+  ],
+  "natural": [
+   "Neem oil: 5 ml per litre of water for early spots.",
+   "Remove self-grown wheat near the field."
+  ],
+  "prevention": [
+   "Grow resistant varieties.",
+   "Sow at the recommended time.",
+   "Avoid too much nitrogen.",
+   "Scout the crop every week."
+  ]
+ },
+ {
+  "crop": "Wheat",
+  "keywords": [
+   "stem",
+   "black"
+  ],
+  "problem": "Stem (Black) Rust",
+  "scientific_name": "Puccinia graminis",
+  "severity": "high",
+  "causes": [
+   "A fungus spread by wind-blown spores.",
+   "Favoured by warm, humid weather late in the season.",
+   "Moves fast and can damage grain filling."
+  ],
+  "symptoms": [
+   "Dark red-brown pustules on stems and leaf sheaths.",
+   "Stems look rough and torn.",
+   "Grain becomes shrivelled."
+  ],
+  "water": "Irrigate in the morning and avoid over-irrigation. Do not leave the crop wet late in the season.",
+  "chemical": [
+   {
+    "name": "Propiconazole 25% EC",
+    "dose": "1 ml per litre of water",
+    "spray_volume": "about 200 litres of spray water per acre",
+    "interval": "repeat once after 15 days if needed",
+    "caution": "Typical label dose. Always read the product label and wear gloves and a mask."
+   }
+  ],
+  "natural": [
+   "There are few reliable natural options once stem rust starts.",
+   "Contact your Krishi Vigyan Kendra quickly, since this rust spreads fast."
+  ],
+  "prevention": [
+   "Grow resistant varieties.",
+   "Sow on time.",
+   "Remove self-grown wheat and barberry-type weeds near fields.",
+   "Scout stems as well as leaves."
+  ]
+ }
+]

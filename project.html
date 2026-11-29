@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KisanDrishti – Crop disease check</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="enter">
+  <div class="rows" aria-hidden="true"></div>
+  <h1 class="brand">Kisan<span>Drishti</span></h1>
+  <p class="tag" id="tagline">Take a photo of your sick crop leaf. Get the likely disease and what to do next.</p>
+  <div class="row" style="justify-content:flex-start">
+    <button class="btn" id="go">Enter</button>
+    <button class="btn alt" id="langEnter">हिन्दी</button>
+  </div>
+</section>
+
+<script>
+/* Enter button works on its own, even if the main script has a problem */
+document.getElementById('go').addEventListener('click',function(){document.getElementById('enter').hidden=true;document.getElementById('app').hidden=false;window.scrollTo(0,0)});
+window.addEventListener('error',function(e){var p=document.getElementById('errbox');if(!p){p=document.createElement('p');p.id='errbox';p.style.cssText='color:#a43a22;font-size:14px;margin-top:16px';document.getElementById('enter').appendChild(p)}p.textContent='Script error: '+e.message});
+</script>
+<main id="app" class="wrap" hidden>
+  <header class="top">
+    <b>KisanDrishti</b>
+    <div class="tools">
+      <button class="btn alt sm" id="lang">हिन्दी</button>
+    </div>
+  </header>
+
+  <div class="step">
+    <h2 id="t1">1. Choose the crop season</h2>
+    <div class="seasons" id="seasons"></div>
+  </div>
+
+  <div class="step">
+    <h2 id="t2">2. Crop name (optional)</h2>
+    <label for="crop" id="cropLbl" style="color:var(--muted);font-size:15px">Helps the result be more accurate</label>
+    <input type="text" id="crop" placeholder="Search crop" autocomplete="off">
+    <div class="chips" id="chips"></div>
+    
+  </div>
+
+  <div class="step">
+    <h2 id="t3">3. Add a photo of the affected leaf</h2>
+    <div class="drop">
+      <img id="prev" alt="Selected crop photo" hidden>
+      <div class="row">
+        <button class="btn" id="pick">Upload photo</button>
+        <button class="btn alt" id="cam">Use camera</button>
+      </div>
+      <p class="tip" id="tip">Use daylight. Fill the frame with one leaf and show the spots clearly.</p>
+      <input type="file" id="f1" accept="image/*" hidden>
+      <input type="file" id="f2" accept="image/*" capture="environment" hidden>
+    </div>
+    <div style="margin-top:14px;text-align:center"><button class="btn" id="run" disabled>Check disease</button></div>
+    <div id="err" class="msg" hidden></div>
+  </div>
+
+  <div class="step res" id="out" hidden aria-live="polite"></div>
+
+  <div class="step" id="histBox" hidden>
+    <h2 id="t4">Recent checks on this device</h2>
+    <div class="hist" id="hist"></div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
